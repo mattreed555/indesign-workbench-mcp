@@ -26,7 +26,7 @@ function needFrame({ frame_id, page, box }) {
 }
 
 export function createServer({ bridge, config }) {
-  const server = new McpServer({ name: 'indesign-workbench', version: '0.1.0' }, { instructions: INSTRUCTIONS });
+  const server = new McpServer({ name: 'workbench-for-indesign', version: '0.1.0' }, { instructions: INSTRUCTIONS });
   const engine = new Engine(bridge, { units: config.units });
   const context = { engine, config, paths: new Paths(config.folders), fail, needFrame };
 

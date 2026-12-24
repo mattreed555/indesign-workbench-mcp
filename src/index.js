@@ -6,4 +6,4 @@ import { createServer } from './server.js';
 
 const server = createServer({ bridge: createBridge(), config: loadConfig() });
 await server.connect(new StdioServerTransport());
-console.error('InDesign Workbench MCP server is ready.');
+console.error('Workbench for InDesign MCP server is ready.');

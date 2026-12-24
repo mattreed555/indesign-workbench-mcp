@@ -1,4 +1,4 @@
-# InDesign Workbench MCP
+# Workbench for InDesign
 
 An MCP server that lets AI assistants control Adobe InDesign on Windows: layout, text, styles, typography checks, page
 previews and export.
@@ -10,7 +10,7 @@ previews and export.
 
 You need Windows 10 or 11, desktop InDesign, and [Node.js](https://nodejs.org) 20 or newer.
 
-1. Put this folder somewhere permanent, such as `C:\Tools\indesign-workbench-mcp`.
+1. Put this folder somewhere permanent, such as `C:\Tools\workbench-for-indesign`.
 2. In that folder, install what it needs:
    ```bash
    npm install --omit=dev --ignore-scripts
@@ -25,7 +25,7 @@ You need Windows 10 or 11, desktop InDesign, and [Node.js](https://nodejs.org) 2
      "mcpServers": {
        "indesign": {
          "command": "node",
-         "args": ["C:\\Tools\\indesign-workbench-mcp\\src\\index.js"],
+         "args": ["C:\\Tools\\workbench-for-indesign\\src\\index.js"],
          "env": {
            "INDESIGN_MCP_UNITS": "in",
            "INDESIGN_MCP_FOLDERS": "C:\\Users\\you\\Documents;D:\\Jobs"

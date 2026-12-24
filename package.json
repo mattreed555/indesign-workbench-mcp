@@ -1,12 +1,12 @@
 {
-  "name": "indesign-workbench-mcp",
+  "name": "workbench-for-indesign",
   "version": "0.1.0",
   "private": true,
   "description": "MCP server that lets AI assistants work in Adobe InDesign on Windows",
   "type": "module",
   "main": "src/index.js",
   "bin": {
-    "indesign-workbench-mcp": "src/index.js"
+    "workbench-for-indesign": "src/index.js"
   },
   "scripts": {
     "start": "node src/index.js",
