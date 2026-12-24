@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "allowJs": true, "checkJs": true, "noEmit": true, "strict": false, "noImplicitAny": false,
+    "noLib": true, "types": [], "jsx": "preserve", "module": "preserve", "moduleDetection": "legacy", "skipLibCheck": true
+  },
+  "files": [
+    "node_modules/types-for-adobe/InDesign/2023/index.d.ts",
+    "src/jsx/es-shim.d.ts", "src/jsx/runtime.jsx", "src/jsx/documents.jsx", "src/jsx/items.jsx", "src/jsx/text.jsx", "src/jsx/styles.jsx", "src/jsx/output.jsx"
+  ]
+}
